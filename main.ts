@@ -8,8 +8,9 @@ import { join } from "node:path";
 
 const ENTRY = [
   "HOOK 0-2s: 06:00 alarm, wallet $0→$4.12, voice 'My AI farmed while I slept.'",
-  "CAPTIONS: word-by-word Anton, centre-low, yellow $/times.",
-  "BEATS: 02:00 stake, 03:30 swap, 05:00 glitch; re-hook 'then it broke' 15s.",
+  "CAPTIONS: word-by-word Anton, centre-low, yellow $/times, max 3 words on screen.",
+  "BEATS: 5s stake the $4.12, 12s swap fails, 20s glitch eats it; re-hook 'then it broke' at 15s.",
+  "LOOP: last frame replays the 06:00 alarm so the Short restarts itself.",
   "END: balance now, 'Tomorrow buys what?'",
   "TOOLS: GPT+ElevenLabs+CapCut",
 ].join(" ");
